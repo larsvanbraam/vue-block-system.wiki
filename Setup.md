@@ -133,7 +133,7 @@ Vue.use(BlockSystem, {
 });
 ```
 
-**Note:** For more custom configuration of the plugin see the configuration section of the wiki!
+**Note:** For more custom configuration of the plugin see the [configuration section](https://github.com/larsvanbraam/vue-block-system/wiki/Configuration) of the wiki!
 
 # Wait for the plugin to be ready
 To make sure the block system is ready there is a promise available that will be resolved when the init call is completed. You can use the promise Vue.blockSystemReady to check if the system is ready. Simply add it to the `src/control/startUp.js` in the Promise.all[] check.
