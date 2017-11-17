@@ -22,6 +22,7 @@ Easily create block based websites!
 4. [Nesting blocks](https://github.com/larsvanbraam/vue-block-system/wiki/Nesting-blocks)
 5. [Buttons](https://github.com/larsvanbraam/vue-block-system/wiki/Buttons)
 6. [Route Hijacking](https://github.com/larsvanbraam/vue-block-system/wiki/Route-hijacking)
+7. [Custom init data](https://github.com/larsvanbraam/vue-block-system/wiki/Custom-init-data)
 
 
 ## Demo
