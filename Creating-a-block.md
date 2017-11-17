@@ -56,5 +56,6 @@ Inside of your block you can access it through the data prop that is passed on t
 
 ```html
 ...
+<p>{{data.foo}}</p>
 ...
 ```
