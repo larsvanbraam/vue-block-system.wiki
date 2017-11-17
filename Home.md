@@ -19,6 +19,8 @@ Easily create block based websites!
     3. [Enabling the block](https://github.com/larsvanbraam/vue-block-system/wiki/Creating-a-block#enabling-the-block)
     4. [Using block data](https://github.com/larsvanbraam/vue-block-system/wiki/Creating-a-block#using-block-data)
 3. [Configuration](https://github.com/larsvanbraam/vue-block-system/wiki/Configuration)
+4. [Nesting blocks](https://github.com/larsvanbraam/vue-block-system/wiki/Nesting-blocks)
+
 
 ## Demo
 The repository contains a demo setup for the block system. It's based on the 0.3.1 version of the vue-skeleton. Since the block system is a plugin it should still work with newer versions of the skeleton. You can preview the demo either downloading the demo folder and running `yarn` to install all dependencies and then run `yarn dev` to start the dev server. 
