@@ -15,6 +15,8 @@ Easily create block based websites!
     2. [Typing block data](https://github.com/larsvanbraam/vue-block-system/wiki/Creating-a-block#typing-block-data)
     3. [Enabling the block](https://github.com/larsvanbraam/vue-block-system/wiki/Creating-a-block#enabling-the-block)
     4. [Using block data](https://github.com/larsvanbraam/vue-block-system/wiki/Creating-a-block#using-block-data)
+3. [Configuration](https://github.com/larsvanbraam/vue-block-system/wiki/Configuration)
+
 
 
 ## Note:
