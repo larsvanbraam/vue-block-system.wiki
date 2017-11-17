@@ -1,7 +1,7 @@
 Easily create block based websites! 
 
 ## Note:
-**!!!! Work in progress, could contains bugs !!!**
+**!!!! Work in progress, will contains bugs !!!**
 
 ## Table of contents
 
