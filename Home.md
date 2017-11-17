@@ -20,7 +20,7 @@ Easily create block based websites!
     4. [Using block data](https://github.com/larsvanbraam/vue-block-system/wiki/Creating-a-block#using-block-data)
 3. [Configuration](https://github.com/larsvanbraam/vue-block-system/wiki/Configuration)
 4. [Nesting blocks](https://github.com/larsvanbraam/vue-block-system/wiki/Nesting-blocks)
-5. [Nesting blocks](https://github.com/larsvanbraam/vue-block-system/wiki/Buttons)
+5. [Buttons](https://github.com/larsvanbraam/vue-block-system/wiki/Buttons)
 
 
 ## Demo
