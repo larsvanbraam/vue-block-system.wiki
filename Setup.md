@@ -1,4 +1,4 @@
-The vue-block-system works with the vue-skeleton, first start with a clean checkout of the vue skeleton and then follow the steps!
+The vue-block-system works with the [vue-skeleton](https://github.com/hjeti/vue-skeleton) by [hjeti](https://github.com/hjeti/), first start with a clean checkout of the vue skeleton and then follow the steps!
 
 # Installing the plugin
 
