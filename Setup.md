@@ -36,6 +36,7 @@ The system needs an init call that contains the startup information for the site
       "landing": "/home",
       "notFound": "/page-not-found"
     }
+  }
 }
 ```
 
