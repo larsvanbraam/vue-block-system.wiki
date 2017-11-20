@@ -51,6 +51,28 @@ new LimitChunkCountPlugin({
 ...
 ```
 
+# Adding the block to a page
+To view your block you need to add it to your page. You should add a block like this:
+
+```json
+{
+  "statusCode": 200,
+  "data": {
+    "title": "Home",
+    "data": {},
+    "blocks": [
+      {
+        "id": "DummyComponent",
+        "data": {
+          "foo": "bar"
+        }
+      }
+    ]
+  }
+}
+
+```
+
 # Using block data
 Inside of your block you can access it through the data prop that is passed on through the block
 
