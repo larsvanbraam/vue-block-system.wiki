@@ -26,7 +26,8 @@ The plugin allows for some extra configuration.
     position: 'absolute',
     top: '0px',
     left: '0px',
-    },  },
+    },  
+  },
 }
 ```
 
