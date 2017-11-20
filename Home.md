@@ -1,7 +1,6 @@
-Easily create block based websites! 
-
-## Note:
-**!!!! Work in progress, will contains bugs !!!**
+<p align="center">
+    <img src="http://vue-block-system.larsvanbraam.nl/vue-block-system-1024.png" alt="vue-block-system" width="512"/>
+</p>
 
 ## Table of contents
 
@@ -35,3 +34,6 @@ The repository contains a demo setup for the block system. It's based on the 0.3
 
 ## Extra's
 1. [Generate documentation](https://github.com/larsvanbraam/vue-block-documentation)
+
+## Note:
+**!!! Work in progress, will contains bugs !!!**
