@@ -5,7 +5,7 @@ If you want to hijack the before route update you can use the `beforeRouteUpdate
 
 ```javascript
 export default {
-  name: 'HomePage',
+  name: 'ContentPage',
   extends: AbstractContentPageComponent,
   beforeRouteUpdate(to, from, next) {
     // Add your awesome project specific code here.
@@ -22,7 +22,7 @@ After a route change is completed a method is triggered, this can be used to hid
 
 ```javascript
 export default {
-  name: 'HomePage',
+  name: 'ContentPage',
   extends: AbstractContentPageComponent,
   methods: {
     handleRouteChangeComplete() {
