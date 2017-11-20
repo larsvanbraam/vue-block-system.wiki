@@ -23,7 +23,7 @@ This wil let you modify the default configuration of the seng-generator, in our 
 ```
 
 # Create the api
-The block system works with json files for generating the pages. In the staticRoot folder create a folder and name it `api` inside this folder you should create another folder called `page`.
+The block system works with json files for generating the pages. In the `staticRoot` folder create a folder and name it `api` inside this folder you should create another folder called `page`.
 
 ## api/init.json
 The system needs an init call that contains the startup information for the site by default this should be the following:
