@@ -32,3 +32,6 @@ Easily create block based websites!
 The repository contains a demo setup for the block system. It's based on the 0.3.1 version of the vue-skeleton. Since the block system is a plugin it should still work with newer versions of the skeleton. You can preview the demo either downloading the demo folder and running `yarn` to install all dependencies and then run `yarn dev` to start the dev server. 
 
 ### [Alternatively you can check the demo online.](http://vue-block-system.larsvanbraam.nl)
+
+## Extra's
+1. [Generate documentation](https://github.com/larsvanbraam/vue-block-documentation)
