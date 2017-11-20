@@ -23,6 +23,7 @@ Easily create block based websites!
 5. [Buttons](https://github.com/larsvanbraam/vue-block-system/wiki/Buttons)
 6. [Route Hijacking](https://github.com/larsvanbraam/vue-block-system/wiki/Route-hijacking)
 7. [Custom init data](https://github.com/larsvanbraam/vue-block-system/wiki/Custom-init-data)
+8. [Linking to blocks within a page](https://github.com/larsvanbraam/vue-block-system/wiki/Linking-to-blocks-within-a-page)
 
 
 ## Demo
