@@ -14,6 +14,7 @@ The plugin allows for some extra configuration.
   api: {
     initCall: '/api/page/{page}',
     pageCall: '/api/page/init',
+    stripLeadingSlash: false,
     axiosInstance: null,
     layoutCache: true,
   },
@@ -58,6 +59,9 @@ This is the path to the init file.
 
 ## pageCall 
 This is the path to the page, the `{page}` part will be replaced with the requested route
+
+## stripLeadingSlash
+With this flag enabled the block system will always strip out the leading slash from page requests.
 
 ## axiosInstance
 If you want to you can provide your own custom axios instance to the block system. If it's not provided it will use a new instance
