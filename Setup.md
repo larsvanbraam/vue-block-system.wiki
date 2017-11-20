@@ -122,6 +122,10 @@ export default {};
 To enable the plugin you simply modify the `src/control/startUp.js` to include the following default configuration:
 
 ```javascript
+import block from 'block';
+import getStore from 'store';
+
+...
 Vue.use(BlockSystem, {
   store: getStore(),
   block,
@@ -132,6 +136,7 @@ Vue.use(BlockSystem, {
     },
   },
 });
+...
 ```
 
 **Note:** For more custom configuration of the plugin see the [configuration section](https://github.com/larsvanbraam/vue-block-system/wiki/Configuration) of the wiki!
