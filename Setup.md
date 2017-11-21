@@ -1,14 +1,14 @@
 The vue-block-system works with the [vue-skeleton](https://github.com/hjeti/vue-skeleton) by [hjeti](https://github.com/hjeti/), first start with a clean checkout of the vue skeleton and then follow the steps!
 
-# Manual setup
-
-## Installing the plugin
+# Installing the plugin
 
 To install the plugin run the following command: 
 
 ```sh
 yarn add vue-block-system
 ```
+
+# Manual setup
 
 ## Setup the seng-generator
 
