@@ -1,6 +1,8 @@
 The vue-block-system works with the [vue-skeleton](https://github.com/hjeti/vue-skeleton) by [hjeti](https://github.com/hjeti/), first start with a clean checkout of the vue skeleton and then follow the steps!
 
-# Installing the plugin
+# Manual setup
+
+## Installing the plugin
 
 To install the plugin run the following command: 
 
@@ -8,7 +10,7 @@ To install the plugin run the following command:
 yarn add vue-block-system
 ```
 
-# Setup the seng-generator
+## Setup the seng-generator
 
 Nobody likes typing the same code over and over again, to automatically generate code you can use the seng-generator. This generator uses templates to output code, the block system includes custom templates that can be used for generating content-pages, blocks and buttons. To add these templates to the seng-generator you run the following command in the root of your project:
 
@@ -22,7 +24,7 @@ This wil let you modify the default configuration of the seng-generator, in our 
 ./template,./node_modules/vue-block-system/template
 ```
 
-# Create the api
+## Create the api
 The block system works with json files for generating the pages. In the `staticRoot` folder create a folder and name it `api` inside this folder you should create another folder called `page`.
 
 ## api/init.json
@@ -40,7 +42,7 @@ The system needs an init call that contains the startup information for the site
 }
 ```
 
-## page/home.json
+### page/home.json
 The default route for when the user hits the site on the `/` is defined in the landing route. This page is the default page of your website. The page structure is the following:
 
 ```json
@@ -54,7 +56,7 @@ The default route for when the user hits the site on the `/` is defined in the l
 }
 ```
 
-## page/page-not-found.json
+### page/page-not-found.json
 When the user tries to load a page that does not exist it loads a not found page. This is just like any other page that contains blocks
 
 ```json
@@ -68,7 +70,7 @@ When the user tries to load a page that does not exist it loads a not found page
 }
 ```
 
-# Generate a content page
+## Generate a content page
 The block system works with a so called 'ContentPage` a content page is just a wildcard page that contains the blocks for the current route. This means you will most likely not create any other pages than this one. To generate the content page you can use the seng-generator. Run the following command in the root of your project:
 
 ```sh
@@ -83,7 +85,7 @@ export default {
 };
 ```
 
-# Create a wildcard route
+## Create a wildcard route
 Since the block system works with a wildcard page we want all the routes to point to the `ContentPage`. First you have to update the `src/data/enum/PagePaths.js` file to contain our new wildcard route. It wil most likely look like this:
 
 ```javascript
@@ -118,7 +120,7 @@ All blocks for the site are generated within a folder called `block`. Create thi
 export default {};
 ```
 
-# Enable the plugin
+## Enable the plugin
 To enable the plugin you simply modify the `src/control/startUp.js` to include the following default configuration:
 
 ```javascript
@@ -154,5 +156,12 @@ return Promise.all([
 ]);
 
 ...
+```
+
+# Automated setup
+For those who do not care about the steps to setup the project you can run the convert script to do this for you! Make sure you are in the root of a clean vue-skeleton project and run the following command:
+
+```sh
+node ./node_modules/vue-block-system/tool/convert.js
 ```
 
