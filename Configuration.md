@@ -10,7 +10,7 @@ The plugin allows for some extra configuration.
     scrollToNextBlockDuration: 1000,
     scrollToNextBlockOffset: 0,
     maxFindParentBlockCount: 50,
-  }
+  },
   api: {
     initCall: '/api/page/{page}',
     pageCall: '/api/page/init',
