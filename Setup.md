@@ -89,7 +89,6 @@ export default {
 After defining the PagePath you have to assign it to the vue router. This can be done in the `src/router/routes.js` file. It wil most likely look like this:
 
 ```javascript
-import { COMPONENT_ID } from 'vue-transition-component';
 import ContentPage from 'page/ContentPage';
 import RoutePaths from '../data/enum/RoutePaths';
 import RouteNames from '../data/enum/RouteNames';
@@ -110,11 +109,12 @@ export default {};
 ```
 
 ## Enable the plugin
-To enable the plugin you simply modify the `src/control/startUp.js` to include the following default configuration:
+To enable the plugin you simply modify the `src/control/bootstrap.js` to include the following default configuration:
 
 ```javascript
-import block from 'block';
-import getStore from 'store';
+import BlockSystem from 'vue-block-system';
+import block from './block';
+import getStore from './store';
 
 ...
 Vue.use(BlockSystem, {
